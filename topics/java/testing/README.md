@@ -1,17 +1,17 @@
-# Testing Java applications
+# Testes em aplicações Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Unit vs. integration tests and the test pyramid.
-- JUnit 5 assertions, lifecycle, parameterized tests, and test naming.
-- Mockito for collaboration boundaries; avoid mocking everything.
-- Spring Boot integration tests and Testcontainers when useful.
-- Test edge cases, failure paths, and business rules.
+## Objetivos de estudo
+- Testes unitários vs. de integração e a pirâmide de testes.
+- Assertions, ciclo de vida, testes parametrizados e nomenclatura no JUnit 5.
+- Mockito nas fronteiras entre componentes; evitar mockar tudo.
+- Testes de integração com Spring Boot e Testcontainers quando fizer sentido.
+- Testar casos de borda, caminhos de falha e regras de negócio.
 
-## Practice
-Test a service with success, validation, not-found, and dependency-failure cases. Add at least one integration test against a real database container when ready.
+## Prática
+Testar um service com casos de sucesso, validação, recurso não encontrado e falha de dependência. Adicionar pelo menos um teste de integração com um banco de dados real em container quando estiver pronto.
 
-## Sources
-- [JUnit 5 User Guide](https://junit.org/junit5/docs/current/user-guide/)
-- [Mockito documentation](https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html)
+## Fontes
+- [Guia do usuário do JUnit 5](https://junit.org/junit5/docs/current/user-guide/)
+- [Documentação do Mockito](https://javadoc.io/doc/org.mockito/mockito-core/latest/org/mockito/Mockito.html)

@@ -1,16 +1,16 @@
-# HTTP, DNS, and TLS fundamentals
+# Fundamentos de HTTP, DNS e TLS
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- DNS lookup, TCP connection, TLS handshake, and HTTP request lifecycle.
-- HTTP methods, status codes, headers, caching, and keep-alive.
-- TLS certificates, trust chains, and certificate validation.
-- How to debug requests from a Java client and a Spring Boot server.
+## Objetivos de estudo
+- Resolução DNS, conexão TCP, handshake TLS e ciclo de vida da requisição HTTP.
+- Métodos HTTP, status codes, headers, cache e keep-alive.
+- Certificados TLS, cadeias de confiança e validação de certificados.
+- Como depurar requisições a partir de um cliente Java e de um servidor Spring Boot.
 
-## Practice
-Call a local Java endpoint with curl, inspect headers and status codes, and document the request lifecycle. Use HTTPS in any deployed experiment.
+## Prática
+Chamar um endpoint Java local com curl, inspecionar headers e status codes e documentar o ciclo de vida da requisição. Usar HTTPS em qualquer experimento publicado.
 
-## Sources
+## Fontes
 - [MDN HTTP](https://developer.mozilla.org/docs/Web/HTTP)
-- [Let's Encrypt documentation](https://letsencrypt.org/docs/)
+- [Documentação do Let's Encrypt](https://letsencrypt.org/docs/)

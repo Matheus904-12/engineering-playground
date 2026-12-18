@@ -1,17 +1,17 @@
-# Java fundamentals
+# Fundamentos de Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- OOP, interfaces, composition, inheritance, and encapsulation.
-- Collections, generics, records, enums, exceptions, and immutability.
-- Streams and lambdas without sacrificing readability.
-- `equals`/`hashCode`, `Optional`, and common pitfalls.
-- JVM, memory basics, garbage collection, and thread safety at a conceptual level.
+## Objetivos de estudo
+- POO, interfaces, composição, herança e encapsulamento.
+- Coleções, generics, records, enums, exceções e imutabilidade.
+- Streams e lambdas sem perder a legibilidade.
+- `equals`/`hashCode`, `Optional` e armadilhas comuns.
+- JVM, noções de memória, garbage collection e thread safety em nível conceitual.
 
-## Practice
-Build small, tested Java examples for a domain model, validation, collection transformations, and exception handling. Use JUnit 5 tests and explain the choices.
+## Prática
+Criar exemplos pequenos e testados em Java para um modelo de domínio, validação, transformações de coleções e tratamento de exceções. Usar testes com JUnit 5 e explicar as escolhas.
 
-## Sources
+## Fontes
 - [Dev.java](https://dev.java/learn/)
 - [Java Language Specification](https://docs.oracle.com/javase/specs/)

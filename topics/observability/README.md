@@ -1,16 +1,16 @@
-# Observability for Java services
+# Observabilidade para serviços Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Structured logs, metrics, traces, correlation IDs, and useful dashboards.
-- Golden signals: latency, traffic, errors, and saturation.
-- Spring Boot Actuator and Micrometer.
-- Alert quality, cardinality, sensitive data, and sampling.
+## Objetivos de estudo
+- Logs estruturados, métricas, traces, correlation IDs e dashboards úteis.
+- Golden signals: latência, tráfego, erros e saturação.
+- Spring Boot Actuator e Micrometer.
+- Qualidade dos alertas, cardinalidade, dados sensíveis e amostragem.
 
-## Practice
-Add Actuator and Micrometer to a Java service, expose health/metrics appropriately, and trace a request through a failure scenario. Never expose management endpoints publicly without deliberate security controls.
+## Prática
+Adicionar Actuator e Micrometer a um serviço Java, expor health e métricas de forma adequada e rastrear uma requisição num cenário de falha. Nunca expor os endpoints de gerenciamento publicamente sem controles de segurança pensados para isso.
 
-## Sources
+## Fontes
 - [Spring Boot Actuator](https://docs.spring.io/spring-boot/reference/actuator/)
 - [OpenTelemetry](https://opentelemetry.io/docs/)

@@ -1,16 +1,16 @@
-# JVM and Java performance fundamentals
+# Fundamentos de performance da JVM e do Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Heap vs. stack, garbage collection, and allocation pressure.
-- Profiling before optimizing; CPU, memory, and latency.
-- Thread pools, blocking calls, and connection pool sizing.
-- Throughput vs. latency and basic load testing.
+## Objetivos de estudo
+- Heap vs. stack, garbage collection e pressão de alocação.
+- Fazer profiling antes de otimizar; CPU, memória e latência.
+- Thread pools, chamadas bloqueantes e dimensionamento de pools de conexão.
+- Throughput vs. latência e noções de teste de carga.
 
-## Practice
-Benchmark a small Java endpoint, record a baseline, change one variable, and compare results. Avoid making performance claims without measurements.
+## Prática
+Fazer benchmark de um endpoint Java pequeno, registrar uma linha de base, mudar uma variável e comparar os resultados. Não fazer afirmações sobre performance sem medições.
 
-## Sources
+## Fontes
 - [Java Flight Recorder](https://docs.oracle.com/javacomponents/jmc-8/jfr-runtime-guide/)
 - [OpenJDK](https://openjdk.org/)

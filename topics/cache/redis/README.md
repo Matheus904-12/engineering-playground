@@ -1,16 +1,16 @@
-# Caching with Redis in Java services
+# Cache com Redis em serviços Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Cache-aside, TTL, invalidation, and cache stampede.
-- What should and should not be cached.
-- Cache consistency, serialization, and failure behavior.
-- Spring Cache abstraction vs. direct Redis operations.
+## Objetivos de estudo
+- Cache-aside, TTL, invalidação e cache stampede.
+- O que deve e o que não deve ir para o cache.
+- Consistência do cache, serialização e comportamento em falhas.
+- Abstração Spring Cache vs. operações diretas no Redis.
 
-## Practice
-Add a Redis cache to a Spring Boot endpoint, measure response behavior, test expiration, and describe what happens when Redis is unavailable.
+## Prática
+Adicionar cache com Redis a um endpoint Spring Boot, medir o comportamento das respostas, testar a expiração e descrever o que acontece quando o Redis fica indisponível.
 
-## Sources
-- [Redis documentation](https://redis.io/docs/latest/)
+## Fontes
+- [Documentação do Redis](https://redis.io/docs/latest/)
 - [Spring Data Redis](https://docs.spring.io/spring-data/redis/reference/)

@@ -1,30 +1,30 @@
-# Topic: <name>
+# Tópico: <nome>
 
-**Status:** Planned  
-**Last reviewed:** YYYY-MM-DD  
-**Primary stack:** Java / Spring Boot (when applicable)
+**Status:** Planejado  
+**Última revisão:** AAAA-MM-DD  
+**Stack principal:** Java / Spring Boot (quando fizer sentido)
 
-## Problem it solves
+## Problema que resolve
 
-## Core concepts
+## Conceitos principais
 
-## How it works
+## Como funciona
 
-## Java example
+## Exemplo em Java
 
-Include a minimal example, explain the important lines, and provide commands to run it.
+Inclua um exemplo mínimo, explique as linhas importantes e informe os comandos para rodá-lo.
 
-## Tests and verification
+## Testes e verificação
 
-- [ ] Unit tests
-- [ ] Integration test, if applicable
-- [ ] Expected output documented
+- [ ] Testes unitários
+- [ ] Teste de integração, se fizer sentido
+- [ ] Saída esperada documentada
 
-## Trade-offs and failure modes
+## Trade-offs e modos de falha
 
-## Security considerations
+## Questões de segurança
 
-## What I learned
+## O que aprendi
 
-## Sources
-- Official documentation:
+## Fontes
+- Documentação oficial:

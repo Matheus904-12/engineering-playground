@@ -1,16 +1,16 @@
-# Apache Kafka and event-driven Java services
+# Apache Kafka e serviços Java orientados a eventos
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Topics, partitions, offsets, producers, consumers, and consumer groups.
-- Keys, ordering, delivery semantics, retries, and dead-letter topics.
-- Idempotent processing, duplicate events, and schema evolution.
-- Event-driven architecture vs. synchronous REST calls.
+## Objetivos de estudo
+- Tópicos, partições, offsets, producers, consumers e consumer groups.
+- Chaves, ordenação, semânticas de entrega, retries e dead-letter topics.
+- Processamento idempotente, eventos duplicados e evolução de schema.
+- Arquitetura orientada a eventos vs. chamadas REST síncronas.
 
-## Practice
-Build a Java producer and Spring Kafka consumer, run Kafka locally with Docker Compose, and test retries and duplicate processing. Document what happens when the consumer fails after processing but before committing an offset.
+## Prática
+Criar um producer em Java e um consumer com Spring Kafka, rodar o Kafka localmente com Docker Compose e testar retries e processamento duplicado. Documentar o que acontece quando o consumer falha depois de processar, mas antes de fazer commit do offset.
 
-## Sources
-- [Apache Kafka documentation](https://kafka.apache.org/documentation/)
+## Fontes
+- [Documentação do Apache Kafka](https://kafka.apache.org/documentation/)
 - [Spring for Apache Kafka](https://docs.spring.io/spring-kafka/reference/)
