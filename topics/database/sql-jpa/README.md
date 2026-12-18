@@ -1,17 +1,17 @@
-# SQL, transactions, and persistence with Java
+# SQL, transações e persistência com Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- SELECT, INSERT, UPDATE, DELETE, joins, indexes, and query plans.
-- Constraints, normalization, and relational modeling.
-- ACID, transaction boundaries, isolation, and locking.
-- JDBC fundamentals and how JPA/Hibernate differs from SQL.
-- N+1 queries, pagination, migrations, and connection pools.
+## Objetivos de estudo
+- SELECT, INSERT, UPDATE, DELETE, joins, índices e planos de execução.
+- Constraints, normalização e modelagem relacional.
+- ACID, limites de transação, isolamento e locks.
+- Fundamentos de JDBC e como JPA/Hibernate se diferencia de SQL.
+- Consultas N+1, paginação, migrations e pools de conexão.
 
-## Practice
-Implement a Spring Data JPA repository backed by PostgreSQL, write migrations, inspect generated SQL, and test transaction behavior. Do not rely on ORM abstractions without understanding the SQL.
+## Prática
+Implementar um repositório Spring Data JPA com PostgreSQL, escrever migrations, inspecionar o SQL gerado e testar o comportamento das transações. Não depender de abstrações do ORM sem entender o SQL por trás.
 
-## Sources
-- [PostgreSQL documentation](https://www.postgresql.org/docs/)
+## Fontes
+- [Documentação do PostgreSQL](https://www.postgresql.org/docs/)
 - [Spring Data JPA](https://docs.spring.io/spring-data/jpa/reference/)

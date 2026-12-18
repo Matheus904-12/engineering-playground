@@ -1,15 +1,15 @@
 # Java / Maven / Gradle
- target/
- build/
- .gradle/
- *.class
+target/
+build/
+.gradle/
+*.class
 
 # IDEs
 .idea/
 .vscode/
 *.iml
 
-# Local environment and secrets
+# Ambiente local e segredos
 .env
 .env.*
 !.env.example

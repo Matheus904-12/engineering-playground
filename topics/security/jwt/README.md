@@ -1,17 +1,17 @@
-# Authentication and JWT
+# Autenticação e JWT
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Authentication vs. authorization; sessions vs. tokens.
-- JWT structure, signing, expiration, issuer, audience, and validation.
-- Password hashing, secret management, refresh-token trade-offs, and revocation.
-- Spring Security filter chain, roles, authorities, and method security.
-- Common risks: trusting decoded-but-unverified claims, leaking tokens, and weak secrets.
+## Objetivos de estudo
+- Autenticação vs. autorização; sessões vs. tokens.
+- Estrutura do JWT, assinatura, expiração, issuer, audience e validação.
+- Hash de senhas, gestão de segredos, trade-offs do refresh token e revogação.
+- Filter chain do Spring Security, roles, authorities e segurança em métodos.
+- Riscos comuns: confiar em claims decodificadas sem verificação, vazar tokens e usar segredos fracos.
 
-## Practice
-Secure a Java Spring Boot API with Spring Security. Add tests for anonymous access, valid tokens, expired tokens, and insufficient permissions. Never commit real secrets.
+## Prática
+Proteger uma API Java Spring Boot com Spring Security. Adicionar testes para acesso anônimo, token válido, token expirado e permissão insuficiente. Nunca commitar segredos reais.
 
-## Sources
+## Fontes
 - [Spring Security](https://docs.spring.io/spring-security/reference/)
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)

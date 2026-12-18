@@ -1,21 +1,21 @@
-# Working on this repository
+# Trabalhando neste repositório
 
-This is a personal engineering study lab. Contributions are welcome when they improve technical accuracy, reproducibility, or clarity.
+Este é um laboratório pessoal de estudos de engenharia. Contribuições são bem-vindas quando melhoram a precisão técnica, a reprodutibilidade ou a clareza.
 
-## Adding a topic
+## Adicionando um tópico
 
-1. Create a folder under `topics/` using a meaningful category.
-2. Start with the template in [`docs/study-template.md`](docs/study-template.md).
-3. Link the topic from the root README.
-4. Include commands and expected output for experiments.
-5. Cite official documentation for behavior that may change.
-6. Mark an experiment as **Verified** only after executing it.
+1. Crie uma pasta em `topics/` com uma categoria que faça sentido.
+2. Comece pelo modelo em [`docs/study-template.md`](docs/study-template.md).
+3. Linke o tópico no README principal.
+4. Inclua os comandos e a saída esperada dos experimentos.
+5. Cite a documentação oficial para comportamentos que podem mudar.
+6. Marque um experimento como **Verificado** só depois de executá-lo.
 
-## Quality checklist
+## Checklist de qualidade
 
-- [ ] The problem and intended use case are clear.
-- [ ] Prerequisites are listed.
-- [ ] Commands are reproducible from a clean environment.
-- [ ] Expected results and troubleshooting notes are included.
-- [ ] Security considerations are covered where relevant.
-- [ ] The status accurately reflects what was tested.
+- [ ] O problema e o caso de uso estão claros.
+- [ ] Os pré-requisitos estão listados.
+- [ ] Os comandos funcionam a partir de um ambiente limpo.
+- [ ] Os resultados esperados e dicas de troubleshooting estão incluídos.
+- [ ] As questões de segurança foram tratadas quando relevantes.
+- [ ] O status reflete exatamente o que foi testado.

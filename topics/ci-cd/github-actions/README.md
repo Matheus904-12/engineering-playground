@@ -1,16 +1,16 @@
-# CI/CD with GitHub Actions for Java
+# CI/CD com GitHub Actions para Java
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Build, test, package, and publish artifacts.
-- Maven/Gradle dependency caching and Java version matrices.
-- Branch protection, pull requests, secrets, and least privilege.
-- Keep workflows reproducible and avoid exposing credentials in logs.
+## Objetivos de estudo
+- Build, testes, empacotamento e publicação de artefatos.
+- Cache de dependências do Maven/Gradle e matrizes de versões do Java.
+- Proteção de branch, pull requests, secrets e privilégio mínimo.
+- Manter os workflows reproduzíveis e não expor credenciais nos logs.
 
-## Practice
-Create a workflow that checks out the repository, configures Java, runs unit tests, and builds a Spring Boot artifact on every pull request.
+## Prática
+Criar um workflow que faça checkout do repositório, configure o Java, rode os testes unitários e gere o artefato Spring Boot a cada pull request.
 
-## Sources
-- [GitHub Actions documentation](https://docs.github.com/actions)
+## Fontes
+- [Documentação do GitHub Actions](https://docs.github.com/actions)
 - [Maven](https://maven.apache.org/guides/)

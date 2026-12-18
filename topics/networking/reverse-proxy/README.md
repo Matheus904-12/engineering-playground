@@ -1,16 +1,16 @@
-# Reverse proxy and HTTP routing
+# Proxy reverso e roteamento HTTP
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Reverse proxy vs. forward proxy; L4 vs. L7 routing.
-- TLS termination, headers, timeouts, and request size limits.
-- Forwarded headers and secure client IP handling.
-- How Java applications behave behind a proxy.
+## Objetivos de estudo
+- Proxy reverso vs. proxy direto (forward); roteamento L4 vs. L7.
+- Terminação TLS, headers, timeouts e limites de tamanho de requisição.
+- Headers de encaminhamento e tratamento seguro do IP do cliente.
+- Como aplicações Java se comportam atrás de um proxy.
 
-## Practice
-Run a Java Spring Boot service behind Nginx, configure routing and timeouts, then document request flow and failure behavior.
+## Prática
+Rodar um serviço Java Spring Boot atrás do Nginx, configurar roteamento e timeouts e documentar o fluxo das requisições e o comportamento em falhas.
 
-## Sources
-- [NGINX documentation](https://nginx.org/en/docs/)
-- [Spring Boot proxy configuration](https://docs.spring.io/spring-boot/reference/)
+## Fontes
+- [Documentação do NGINX](https://nginx.org/en/docs/)
+- [Configuração de proxy no Spring Boot](https://docs.spring.io/spring-boot/reference/)

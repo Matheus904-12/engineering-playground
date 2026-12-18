@@ -1,17 +1,17 @@
-# REST APIs with Spring Boot
+# APIs REST com Spring Boot
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Controllers, services, repositories, DTOs, and dependency injection.
-- HTTP methods and status codes, validation, pagination, and error responses.
-- Configuration by profiles and environment variables.
-- API documentation with OpenAPI.
-- Keep business logic out of controllers and avoid unnecessary layers.
+## Objetivos de estudo
+- Controllers, services, repositories, DTOs e injeção de dependência.
+- Métodos HTTP e status codes, validação, paginação e respostas de erro.
+- Configuração por profiles e variáveis de ambiente.
+- Documentação da API com OpenAPI.
+- Manter a regra de negócio fora dos controllers e evitar camadas desnecessárias.
 
-## Practice
-Create a Java Spring Boot CRUD API with request/response DTOs, Bean Validation, consistent error handling, and tests. Document curl examples and expected responses.
+## Prática
+Criar uma API CRUD em Java com Spring Boot, com DTOs de requisição e resposta, Bean Validation, tratamento de erros consistente e testes. Documentar exemplos com curl e as respostas esperadas.
 
-## Sources
-- [Spring Boot reference](https://docs.spring.io/spring-boot/index.html)
-- [Spring guides](https://spring.io/guides)
+## Fontes
+- [Referência do Spring Boot](https://docs.spring.io/spring-boot/index.html)
+- [Guias do Spring](https://spring.io/guides)

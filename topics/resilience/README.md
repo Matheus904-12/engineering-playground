@@ -1,16 +1,16 @@
-# Resilience and failure handling
+# Resiliência e tratamento de falhas
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Timeouts, bounded retries, exponential backoff, and jitter.
-- Circuit breakers, bulkheads, rate limits, and graceful degradation.
-- Idempotency and safe handling of repeated requests.
-- Why a fallback can hide failures if observability is poor.
+## Objetivos de estudo
+- Timeouts, retries limitados, backoff exponencial e jitter.
+- Circuit breakers, bulkheads, rate limits e degradação graciosa.
+- Idempotência e tratamento seguro de requisições repetidas.
+- Por que um fallback pode esconder falhas quando a observabilidade é fraca.
 
-## Practice
-Use a Java Spring Boot service to simulate a slow or unavailable dependency. Compare behavior with timeouts and bounded retries, and document the results.
+## Prática
+Usar um serviço Java Spring Boot para simular uma dependência lenta ou indisponível. Comparar o comportamento com timeouts e retries limitados e documentar os resultados.
 
-## Sources
+## Fontes
 - [Resilience4j](https://resilience4j.readme.io/)
-- [Google SRE books](https://sre.google/books/)
+- [Livros de SRE do Google](https://sre.google/books/)

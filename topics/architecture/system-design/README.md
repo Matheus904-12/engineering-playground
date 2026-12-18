@@ -1,17 +1,17 @@
-# System design fundamentals
+# Fundamentos de design de sistemas
 
-**Status:** Planned
+**Status:** Planejado
 
-## Study goals
-- Functional and non-functional requirements, constraints, and SLOs.
-- Capacity estimates, bottlenecks, caching, queues, and data stores.
-- Monolith vs. modular monolith vs. microservices.
-- Consistency, availability, partition tolerance, and failure domains.
-- Trade-offs: every design should explain why it fits the requirements.
+## Objetivos de estudo
+- Requisitos funcionais e não funcionais, restrições e SLOs.
+- Estimativas de capacidade, gargalos, cache, filas e armazenamento de dados.
+- Monolito vs. monolito modular vs. microsserviços.
+- Consistência, disponibilidade, tolerância a partições e domínios de falha.
+- Trade-offs: todo design deve explicar por que atende aos requisitos.
 
-## Practice
-Design a URL shortener or ticket-monitoring service. Write requirements, API contracts, a high-level diagram, data model, bottlenecks, and failure scenarios. Use Java/Spring Boot for any runnable service prototype.
+## Prática
+Desenhar um encurtador de URLs ou um serviço de monitoramento de chamados. Escrever requisitos, contratos de API, um diagrama de alto nível, o modelo de dados, os gargalos e os cenários de falha. Usar Java/Spring Boot em qualquer protótipo executável.
 
-## Sources
+## Fontes
 - [Microsoft Azure Architecture Center](https://learn.microsoft.com/azure/architecture/)
 - [AWS Well-Architected](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html)
